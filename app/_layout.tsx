@@ -12,6 +12,8 @@ export default function RootLayout() {
         <Stack.Screen name="flight-booking" />
         <Stack.Screen name="driver-register" />
         <Stack.Screen name="driver-pending" />
+        <Stack.Screen name="driver-home" />
+        <Stack.Screen name="live-tracking" />
         <Stack.Screen name="login" />
       </Stack>
       <StatusBar style="light" />

@@ -1,12 +1,12 @@
 import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import {
-    Platform,
-    SafeAreaView, ScrollView,
-    StatusBar,
-    StyleSheet,
-    Text, TouchableOpacity,
-    View
+  Platform,
+  SafeAreaView, ScrollView,
+  StatusBar,
+  StyleSheet,
+  Text, TouchableOpacity,
+  View
 } from 'react-native';
 
 export default function FlightBooking() {
@@ -49,10 +49,7 @@ export default function FlightBooking() {
   };
 
   const handleConfirm = () => {
-    alert(
-      `Booking confirmed!\n\nCabin: ${cabin === 'economy' ? 'Economy' : 'Business'}\nTransfer: ${tier.toUpperCase()}\nTotal: ₦${total.toLocaleString()}`
-    );
-    router.push('/passenger-home');
+    router.push('/live-tracking');
   };
 
   return (

@@ -1,10 +1,10 @@
 import { useRouter } from 'expo-router';
 import React from 'react';
 import {
-    SafeAreaView,
-    StyleSheet,
-    Text, TouchableOpacity,
-    View
+  SafeAreaView,
+  StyleSheet,
+  Text, TouchableOpacity,
+  View
 } from 'react-native';
 
 export default function DriverPending() {
@@ -58,7 +58,7 @@ export default function DriverPending() {
 
         <TouchableOpacity
           style={styles.cta}
-          onPress={() => router.push('/')}
+          onPress={() => router.push('/driver-home')}
           activeOpacity={0.85}
         >
           <Text style={styles.ctaTxt}>Back to home</Text>
